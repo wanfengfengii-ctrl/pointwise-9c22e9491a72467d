@@ -1,5 +1,8 @@
 COUNT = 8192
 SIZE = COUNT * 3 // 2
+# Three heads, one chunk per curve on each head (coded caching, t=1).
+HEADS = 3
+CHUNK = SIZE // HEADS
 
 
 def pack(values):
